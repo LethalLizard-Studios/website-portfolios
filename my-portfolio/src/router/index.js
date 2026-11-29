@@ -28,6 +28,11 @@ const router = createRouter({
       name: 'sea-of-thieves-guide',
       component: () => import('../views/SeaOfThievesView.vue'),
     },
+    {
+      path: '/sarah',
+      name: 'sarah',
+      component: () => import('../views/SarahView.vue'),
+    },
   ],
 })
 
