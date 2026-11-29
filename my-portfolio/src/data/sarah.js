@@ -15,13 +15,15 @@ export const about = {
   ],
 }
 
+// An image of her resume in /public. Set image to '' to hide the section.
+export const resume = { image: '/sarah-resume.png', width: 576, height: 613 }
+
 // The Polaroid strip under "About me". Empty the list to hide the section.
 export const snapshots = [
-  { image: '/sarah-photos/forest-trail.jpg', title: 'On the trail' },
-  { image: '/sarah-photos/shoreline.jpg', title: 'By the shore' },
-  { image: '/sarah-photos/ski-viewpoint.jpg', title: 'Ski day' },
+  { image: '/sarah-photos/forest-trail.jpg', title: 'Trail running' },
+  { image: '/sarah-photos/ski-viewpoint.jpg', title: 'Whistler blue bird!' },
   { image: '/sarah-photos/snow-break.jpg', title: 'Snow break' },
-  { image: '/sarah-photos/rocky-lookout.jpg', title: 'At the lookout' },
+  { image: '/sarah-photos/rocky-lookout.jpg', title: 'Hiked (mostly) up the mountain!' },
 ]
 
 // Shown in the programming graphic.

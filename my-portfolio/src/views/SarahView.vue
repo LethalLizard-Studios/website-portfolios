@@ -5,6 +5,7 @@ import {
   intro,
   about,
   snapshots,
+  resume,
   coding,
   projects,
   artGroups,
@@ -159,6 +160,7 @@ onBeforeUnmount(() => window.removeEventListener('message', fitEmbed))
         <RouterLink to="#instagram">Design</RouterLink>
         <RouterLink to="#jams">Game jams</RouterLink>
         <RouterLink to="#art">Art</RouterLink>
+        <RouterLink to="#resume">Resume</RouterLink>
       </nav>
     </header>
 
@@ -389,6 +391,25 @@ onBeforeUnmount(() => window.removeEventListener('message', fitEmbed))
             </ul>
             <p class="bubbles__hint">Tap a bubble to switch languages</p>
           </div>
+        </div>
+      </section>
+
+      <section v-if="resume.image" id="resume" v-reveal class="section">
+        <h2 class="section__title">Resume</h2>
+        <div class="flourish" aria-hidden="true">&#10022;</div>
+
+        <div class="resume">
+          <img
+            :src="resume.image"
+            :width="resume.width"
+            :height="resume.height"
+            alt="Sarah's resume: experience, education, languages, skills and projects"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="browser__actions">
+          <a class="button" :href="resume.image" target="_blank" rel="noopener">Open full size</a>
         </div>
       </section>
 
@@ -1102,6 +1123,22 @@ h3 {
   display: block;
   padding-top: 0.45rem;
   font-family: var(--serif);
+}
+
+/* ── Resume ── */
+.resume {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 0.75rem;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: var(--shadow);
+}
+
+.resume img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 /* ── Polaroid strip ── */
