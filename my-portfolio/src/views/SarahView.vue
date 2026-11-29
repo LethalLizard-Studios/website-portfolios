@@ -277,7 +277,10 @@ onBeforeUnmount(() => window.removeEventListener('message', fitEmbed))
         <h2 class="section__title">Design on Instagram</h2>
         <div class="flourish" aria-hidden="true">&#10022;</div>
 
-        <p class="feed__intro">Graphics for the Dalhousie Southeast Asian Nations Society</p>
+        <p class="feed__intro">
+          I created the posts shown here for the Dalhousie Southeast Asian Nations Society. Other posts on
+          the society&#39;s account aren&#39;t my work.
+        </p>
 
         <div ref="feed" class="feed" tabindex="0" role="region" aria-label="Instagram posts">
           <template v-if="embedGroups.length">
