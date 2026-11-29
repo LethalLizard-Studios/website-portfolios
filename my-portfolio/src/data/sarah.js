@@ -2,7 +2,7 @@
 // with her real details; the page updates automatically.
 
 export const intro = {
-  name: 'Sarah',
+  name: 'Sarah Nguyen',
   tagline: 'Computer science student making art, games and design.',
 }
 
