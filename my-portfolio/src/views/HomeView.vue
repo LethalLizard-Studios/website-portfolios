@@ -16,7 +16,6 @@ import { RouterLink } from 'vue-router'
       <nav class="hero__nav" aria-label="Site sections">
         <RouterLink class="btn btn--primary" to="/sanction">SANCTION</RouterLink>
         <RouterLink class="btn btn--outline" to="/portfolio">Leland Carter Portfolio</RouterLink>
-        <RouterLink class="btn btn--outline" to="/sarah">Sarah's Portfolio</RouterLink>
 <RouterLink class="btn btn--outline" to="/sea-of-thieves-guide">SOT Guide</RouterLink>
       </nav>
     </section>
