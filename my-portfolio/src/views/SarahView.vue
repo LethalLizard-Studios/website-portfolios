@@ -145,6 +145,14 @@ function fitEmbed(event) {
   }
 }
 
+// Asks search engines not to list this page. The tag is removed on leaving, so
+// the rest of the site can still be listed.
+const robotsTag = document.createElement('meta')
+robotsTag.name = 'robots'
+robotsTag.content = 'noindex'
+onMounted(() => document.head.appendChild(robotsTag))
+onBeforeUnmount(() => robotsTag.remove())
+
 onMounted(() => window.addEventListener('message', fitEmbed))
 onBeforeUnmount(() => window.removeEventListener('message', fitEmbed))
 </script>
